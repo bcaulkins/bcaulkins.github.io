@@ -18,7 +18,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: thistledown
+title: Coldmizer.net
 email: briancaulkins@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   Using github pages as a place to keep a simple blog.
